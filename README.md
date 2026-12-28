@@ -24,16 +24,16 @@ Open http://localhost:4200.
 ## Screenshots
 
 ### Exercise 1: Control flow
-![Exercise 1](screenshots/exercise1.png)
+![Exercise 1](screenshots/Exercise1.png)
 
 ### Exercise 2: Structural directives
-![Exercise 2](screenshots/exercise2.png)
+![Exercise 2](screenshots/Exercise2.png)
 
 ### Exercise 3: ngClass and ngStyle
-![Exercise 3](screenshots/exercise3.png)
+![Exercise 3](screenshots/Exercise3.png)
 
 ### Exercise 4: Built-in pipes
-![Exercise 4](screenshots/exercise4.png)
+![Exercise 4](screenshots/Exercise4.png)
 
 ### Exercise 5: Student list with department filter
-![Exercise 5](screenshots/exercise5.png)
+![Exercise 5](screenshots/Exercise5.png)
